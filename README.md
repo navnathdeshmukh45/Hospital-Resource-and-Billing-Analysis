@@ -24,7 +24,7 @@ The result is a reusable analysis workflow that helps managers, analysts, and re
 
 ---
 
-## Project Screenshots
+<!-- ## Project Screenshots
 
 > Add screenshots of the Streamlit dashboard and key notebook visualizations here before publishing the project.
 
@@ -36,7 +36,7 @@ Suggested screenshots:
 - Top medical conditions
 - Doctor patient volume
 
----
+--- -->
 
 ## Key Features
 
@@ -309,10 +309,5 @@ The analysis can support staffing, bed utilization, billing review, insurance co
 
 ---
 
-## Privacy and Responsible Use
-
-Do not upload real patient-identifiable records without organizational approval and appropriate privacy controls. Before real-world use, apply anonymization, access controls, audit logging, encryption, and compliance checks relevant to the applicable healthcare regulations.
-
----
 
 
