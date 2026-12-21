@@ -253,7 +253,7 @@ Medication and test-result distributions provide a repeatable baseline for opera
 
 ---
 
-## Interview Talking Points
+<!-- ## Interview Talking Points
 
 ### What problem did you solve?
 
@@ -282,9 +282,9 @@ The analysis can support staffing, bed utilization, billing review, insurance co
 - Move repeated transformation logic into reusable Python functions
 - Add data privacy controls for identifiable patient information
 
----
+--- -->
 
-## Limitations
+<!-- ## Limitations
 
 - The current dashboard requires uploaded data to follow the expected CSV schema.
 - The repository does not include a reproducible package-lock or requirements file.
@@ -307,7 +307,7 @@ The analysis can support staffing, bed utilization, billing review, insurance co
 - Add unit tests and CI/CD automation
 - Deploy the Streamlit application to a cloud environment
 
----
+<!-- --- --> -->
 
 
 
